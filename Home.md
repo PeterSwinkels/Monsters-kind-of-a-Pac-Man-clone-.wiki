@@ -1,1 +1,1 @@
-Although I wrote this years ago, I did recently take the time to fix any bugs I could fine. However, if you want to play a proper Pac-Man like game, this is probably going to disappoint. Might be useful as a starting point for writing another maze game.
+Although I wrote this years ago, I did recently take the time to fix any bugs I could find. However, if you want to play a proper Pac-Man like game, this is probably going to disappoint. Might be useful as a starting point for writing another maze game.
